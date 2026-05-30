@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"defer></script>
+</head>
+<body>
+    <h1>Sistema de Pagamento</h1>
+    <div class="container">
+        <div class="card">
+            <h2>Cartão de Crédito</h2>
+            <p>Faça pagamentos usando seu cartão de crédito</p>
+            <a href="https://www.mastercard.com/br/pt/personal/ways-to-pay/contactless.html" target="_blank">Pagar com Cartão de Crédito</a>
+        </div>
+        <div class="card">
+            <h2>PayPal</h2>
+            <p>Use sua conta PayPal para realizar pagamentos</p>
+            <a href="https://www.paypal.com/br/home/paypal.html" target="_blank">Pagar com PayPal</a>
+        </div>
+        <div class="card">
+            <h2>Pix</h2>
+            <p>Realize pagamentos instantâneos usando Pix</p>
+            <a href="https://www.bcb.gov.br/estabilidadefinanceira/pix" target="_blank">Pagar com Pix</a>
+        </div>
+    </div>
+
+     <button id="btn-ajuda" onclick="abrirChat()">
+        Posso Ajudar?
+    </button>
+
+    <!-- Janela de chat -->
+    <div id="chat-box">
+        <div class="chat-header">
+            Assistente Virtual
+        </div>
+
+        <div class="chat-body">
+            Olá! Como posso ajudar você?
+        </div>
+
+        <input
+            type="text"
+            placeholder="Digite sua mensagem..."
+        >
+    </div>
+
+
+</body>
+</html>
